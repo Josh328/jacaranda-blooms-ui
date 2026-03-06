@@ -38,33 +38,10 @@ const HeroSection = () => {
       <div className="absolute inset-0 hero-overlay" />
 
       {/* Content */}
-      <div className="relative z-10 container mx-auto px-6 flex flex-col lg:flex-row items-center justify-between min-h-screen py-20">
-        {/* Left: Swaying Jacaranda Tree */}
+      <div className="relative z-10 container mx-auto px-6 flex flex-col items-center justify-center min-h-screen py-20">
+        {/* Text */}
         <motion.div
-          className="flex-shrink-0 mb-8 lg:mb-0"
-          initial={{ opacity: 0, x: -60 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 1, delay: 0.3 }}
-        >
-          <motion.img
-            src={jacarandaTree}
-            alt="Jacaranda Tree"
-            className="w-52 md:w-72 lg:w-80 h-auto drop-shadow-2xl"
-            animate={{
-              rotate: [0, 1.5, -1.5, 0.8, -0.8, 0],
-            }}
-            transition={{
-              duration: 6,
-              repeat: Infinity,
-              ease: "easeInOut",
-            }}
-            style={{ transformOrigin: "bottom center" }}
-          />
-        </motion.div>
-
-        {/* Right: Text */}
-        <motion.div
-          className="text-center lg:text-right lg:ml-12 max-w-2xl"
+          className="text-center max-w-2xl"
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
