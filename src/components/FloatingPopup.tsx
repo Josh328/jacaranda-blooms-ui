@@ -44,7 +44,7 @@ const FloatingPopup = () => {
             >
               {/* Banner text positioned on the poster the child holds */}
               <div className="relative">
-                <div className="absolute top-[8%] left-1/2 -translate-x-1/2 w-[70%] text-center z-10">
+                <div className="absolute top-[46%] left-1/2 -translate-x-1/2 w-[70%] text-center z-10">
                   <p className="font-display font-bold text-navy text-[11px] md:text-sm leading-tight drop-shadow-sm">
                     📋 Book a Visit Today!
                   </p>
