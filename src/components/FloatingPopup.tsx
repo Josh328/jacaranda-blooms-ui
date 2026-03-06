@@ -21,38 +21,47 @@ const FloatingPopup = () => {
     <AnimatePresence>
       {visible && (
         <motion.div
-          className="fixed bottom-6 left-6 z-50 flex items-end gap-0"
+          className="fixed bottom-6 left-6 z-50"
           initial={{ opacity: 0, y: 60, scale: 0.8 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
           exit={{ opacity: 0, y: 60, scale: 0.8 }}
           transition={{ type: "spring", damping: 15 }}
         >
-          {/* 3D Cartoon Child */}
-          <motion.img
-            src={popupChild}
-            alt="Cartoon child holding poster"
-            className="w-28 md:w-36 h-auto -mr-4 relative z-10 drop-shadow-lg"
-            animate={{ y: [0, -6, 0] }}
-            transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-          />
-
-          {/* Poster overlay on the child's blank sign area */}
-          <div className="relative bg-card rounded-2xl shadow-2xl p-5 max-w-[220px] border-2 border-jacaranda/30 mb-8">
+          <div className="relative">
+            {/* Close button */}
             <button
               onClick={() => setVisible(false)}
-              className="absolute -top-2 -right-2 w-7 h-7 rounded-full bg-destructive text-destructive-foreground flex items-center justify-center font-bold text-sm shadow-md hover:scale-110 transition-transform"
+              className="absolute -top-2 right-0 z-20 w-7 h-7 rounded-full bg-destructive text-destructive-foreground flex items-center justify-center font-bold text-sm shadow-md hover:scale-110 transition-transform"
             >
               ✕
             </button>
-            <p className="font-display font-bold text-foreground text-sm mb-3">
-              📋 Book a Visit Today!
-            </p>
-            <a
-              href="#booking"
-              className="block text-center px-4 py-2 rounded-full bg-sunshine text-accent-foreground font-display font-bold text-sm shadow hover:shadow-lg transition-shadow"
+
+            {/* 3D Child holding poster - poster text overlaid on the image */}
+            <motion.div
+              className="relative"
+              animate={{ y: [0, -6, 0] }}
+              transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
             >
-              Book Now
-            </a>
+              <img
+                src={popupChild}
+                alt="3D cartoon child holding a poster"
+                className="w-36 md:w-44 h-auto drop-shadow-lg"
+              />
+              {/* Text overlaid on the child's poster/sign area */}
+              <div className="absolute inset-0 flex flex-col items-center justify-center pt-2">
+                <div className="bg-card/90 backdrop-blur-sm rounded-xl px-4 py-3 shadow-lg border-2 border-jacaranda/30 text-center max-w-[140px]">
+                  <p className="font-display font-bold text-foreground text-xs mb-2 leading-tight">
+                    📋 Book a Visit Today!
+                  </p>
+                  <a
+                    href="#booking"
+                    className="block px-3 py-1.5 rounded-full bg-sunshine text-accent-foreground font-display font-bold text-xs shadow hover:shadow-lg transition-shadow"
+                  >
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </motion.div>
           </div>
         </motion.div>
       )}
