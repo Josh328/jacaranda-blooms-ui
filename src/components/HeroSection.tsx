@@ -47,7 +47,7 @@ const HeroSection = () => {
           transition={{ duration: 0.8, delay: 0.6 }}
         >
           {/* Logo text */}
-          <div className="flex items-center justify-center lg:justify-end gap-3 mb-6">
+          <div className="flex items-center justify-center gap-3 mb-6">
             <div className="w-14 h-14 rounded-full bg-jacaranda flex items-center justify-center">
               <span className="text-primary-foreground font-display font-black text-2xl">J</span>
             </div>
