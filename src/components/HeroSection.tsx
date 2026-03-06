@@ -62,7 +62,7 @@ const HeroSection = () => {
             <span className="text-sunshine">Daycare</span>
           </h1>
 
-          <p className="text-lg md:text-xl text-primary-foreground/80 font-body mb-8 max-w-lg ml-auto">
+          <p className="text-lg md:text-xl text-primary-foreground/80 font-body mb-8 max-w-lg mx-auto">
             Where every child blooms. A safe, playful, and nurturing environment in the heart of Nanyuki, Kenya.
           </p>
 
