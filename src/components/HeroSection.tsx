@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import jacarandaTree from "@/assets/jacaranda-tree-real.png";
 import heroImg1 from "@/assets/hero-children-1.jpg";
 import heroImg2 from "@/assets/hero-children-2.jpg";
 import heroImg3 from "@/assets/hero-children-3.jpg";
@@ -39,39 +38,16 @@ const HeroSection = () => {
       <div className="absolute inset-0 hero-overlay" />
 
       {/* Content */}
-      <div className="relative z-10 container mx-auto px-6 flex flex-col lg:flex-row items-center justify-between min-h-screen py-20">
-        {/* Left: Swaying Jacaranda Tree */}
+      <div className="relative z-10 container mx-auto px-6 flex flex-col items-center justify-center min-h-screen py-20">
+        {/* Text */}
         <motion.div
-          className="flex-shrink-0 mb-8 lg:mb-0"
-          initial={{ opacity: 0, x: -60 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 1, delay: 0.3 }}
-        >
-          <motion.img
-            src={jacarandaTree}
-            alt="Jacaranda Tree"
-            className="w-52 md:w-72 lg:w-80 h-auto drop-shadow-2xl"
-            animate={{
-              rotate: [0, 1.5, -1.5, 0.8, -0.8, 0],
-            }}
-            transition={{
-              duration: 6,
-              repeat: Infinity,
-              ease: "easeInOut",
-            }}
-            style={{ transformOrigin: "bottom center" }}
-          />
-        </motion.div>
-
-        {/* Right: Text */}
-        <motion.div
-          className="text-center lg:text-right lg:ml-12 max-w-2xl"
+          className="text-center max-w-2xl"
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
         >
           {/* Logo text */}
-          <div className="flex items-center justify-center lg:justify-end gap-3 mb-6">
+          <div className="flex items-center justify-center gap-3 mb-6">
             <div className="w-14 h-14 rounded-full bg-jacaranda flex items-center justify-center">
               <span className="text-primary-foreground font-display font-black text-2xl">J</span>
             </div>
@@ -86,7 +62,7 @@ const HeroSection = () => {
             <span className="text-sunshine">Daycare</span>
           </h1>
 
-          <p className="text-lg md:text-xl text-primary-foreground/80 font-body mb-8 max-w-lg ml-auto">
+          <p className="text-lg md:text-xl text-primary-foreground/80 font-body mb-8 max-w-lg mx-auto">
             Where every child blooms. A safe, playful, and nurturing environment in the heart of Nanyuki, Kenya.
           </p>
 

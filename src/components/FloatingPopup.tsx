@@ -42,24 +42,24 @@ const FloatingPopup = () => {
               animate={{ y: [0, -6, 0] }}
               transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
             >
-              <img
-                src={popupChild}
-                alt="3D cartoon child holding a poster"
-                className="w-36 md:w-44 h-auto drop-shadow-lg"
-              />
-              {/* Text overlaid on the child's poster/sign area */}
-              <div className="absolute inset-0 flex flex-col items-center justify-center pt-2">
-                <div className="bg-card/90 backdrop-blur-sm rounded-xl px-4 py-3 shadow-lg border-2 border-jacaranda/30 text-center max-w-[140px]">
-                  <p className="font-display font-bold text-foreground text-xs mb-2 leading-tight">
+              {/* Banner text positioned on the poster the child holds */}
+              <div className="relative">
+                <div className="absolute top-[4%] left-1/2 -translate-x-1/2 w-[65%] text-center">
+                  <p className="font-display font-bold text-foreground text-[10px] md:text-xs leading-tight mb-1">
                     📋 Book a Visit Today!
                   </p>
                   <a
                     href="#booking"
-                    className="block px-3 py-1.5 rounded-full bg-sunshine text-accent-foreground font-display font-bold text-xs shadow hover:shadow-lg transition-shadow"
+                    className="inline-block px-3 py-1 rounded-full bg-sunshine text-accent-foreground font-display font-bold text-[9px] md:text-[10px] shadow hover:shadow-lg transition-shadow"
                   >
                     Book Now
                   </a>
                 </div>
+                <img
+                  src={popupChild}
+                  alt="3D cartoon child holding a poster"
+                  className="w-40 md:w-48 h-auto drop-shadow-lg"
+                />
               </div>
             </motion.div>
           </div>
