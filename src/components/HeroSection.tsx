@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import jacarandaTree from "@/assets/jacaranda-tree-real.png";
 import heroImg1 from "@/assets/hero-children-1.jpg";
 import heroImg2 from "@/assets/hero-children-2.jpg";
 import heroImg3 from "@/assets/hero-children-3.jpg";
