@@ -40,17 +40,26 @@ const HeroSection = () => {
 
       {/* Content */}
       <div className="relative z-10 container mx-auto px-6 flex flex-col lg:flex-row items-center justify-between min-h-screen py-20">
-        {/* Left: Real Jacaranda Tree */}
+        {/* Left: Swaying Jacaranda Tree */}
         <motion.div
           className="flex-shrink-0 mb-8 lg:mb-0"
           initial={{ opacity: 0, x: -60 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 1, delay: 0.3 }}
         >
-          <img
+          <motion.img
             src={jacarandaTree}
             alt="Jacaranda Tree"
             className="w-52 md:w-72 lg:w-80 h-auto drop-shadow-2xl"
+            animate={{
+              rotate: [0, 1.5, -1.5, 0.8, -0.8, 0],
+            }}
+            transition={{
+              duration: 6,
+              repeat: Infinity,
+              ease: "easeInOut",
+            }}
+            style={{ transformOrigin: "bottom center" }}
           />
         </motion.div>
 
