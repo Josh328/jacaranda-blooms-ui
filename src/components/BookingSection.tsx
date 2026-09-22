@@ -40,9 +40,28 @@ const BookingSection = () => {
           <h2 className="font-display font-black text-4xl md:text-6xl text-primary-foreground mb-6">
             BOOK A <span className="text-sunshine">VISIT</span>
           </h2>
-          <p className="text-primary-foreground/70 font-body text-lg mb-10 max-w-md mx-auto">
+          <p className="text-primary-foreground/70 font-body text-lg mb-8 max-w-md mx-auto">
             Come see our beautiful space and meet our caring team. Your child's journey starts here!
           </p>
+
+          {/* Contact details */}
+          <div className="flex flex-wrap justify-center gap-3 mb-10 max-w-2xl mx-auto">
+            {[
+              { icon: "📍", label: "Nanyuki, Kenya" },
+              { icon: "✉️", label: "hello@jacarandadaycare.co.ke" },
+              { icon: "📞", label: "+254 700 000 000" },
+              { icon: "🕐", label: "Mon–Fri, 8:00 AM – 2:00 PM" },
+            ].map((item) => (
+              <div
+                key={item.label}
+                className="flex items-center gap-2 px-4 py-2 rounded-full bg-navy-light/80 border border-primary-foreground/10 text-primary-foreground/80 font-body text-sm"
+              >
+                <span>{item.icon}</span>
+                <span>{item.label}</span>
+              </div>
+            ))}
+          </div>
+
           <motion.a
             href="#contact"
             className="inline-block px-12 py-5 rounded-full bg-sunshine text-accent-foreground font-display font-bold text-xl shadow-2xl"
