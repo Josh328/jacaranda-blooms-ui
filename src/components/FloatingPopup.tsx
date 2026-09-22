@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import popupChild from "@/assets/popup-child.png";
+import popupChild from "@/assets/popup-child-poster.png";
 
 const FloatingPopup = () => {
   const [visible, setVisible] = useState(false);
@@ -36,31 +36,19 @@ const FloatingPopup = () => {
               ✕
             </button>
 
-            {/* 3D Child holding poster - poster text overlaid on the image */}
+            {/* 3D child holding the finished poster */}
             <motion.div
               className="relative"
               animate={{ y: [0, -6, 0] }}
               transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
             >
-              {/* Banner text positioned on the poster the child holds */}
-              <div className="relative">
-                <div className="absolute top-[46%] left-1/2 -translate-x-1/2 w-[70%] text-center z-10">
-                  <p className="font-display font-bold text-navy text-[11px] md:text-sm leading-tight drop-shadow-sm">
-                    📋 Book a Visit Today!
-                  </p>
-                  <a
-                    href="#booking"
-                    className="inline-block mt-1 px-4 py-1.5 rounded-full bg-sunshine text-accent-foreground font-display font-bold text-[10px] md:text-xs shadow-md hover:shadow-lg transition-shadow"
-                  >
-                    Book Now
-                  </a>
-                </div>
+              <a href="#booking" aria-label="Book a visit at Jacaranda Daycare">
                 <img
                   src={popupChild}
-                  alt="3D cartoon child holding a poster"
+                  alt="Happy 3D child holding a Book a Visit Today poster"
                   className="w-40 md:w-48 h-auto drop-shadow-lg"
                 />
-              </div>
+              </a>
             </motion.div>
           </div>
         </motion.div>
