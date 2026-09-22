@@ -119,10 +119,10 @@ const FooterSection = () => {
                 <div className="w-8 h-8 rounded-full bg-jacaranda flex items-center justify-center">
                   <span className="text-primary-foreground font-display font-black text-sm">J</span>
                 </div>
-                <span className="font-display font-bold text-primary-foreground text-sm">Jacaranda Daycare</span>
+                <span className="font-display font-bold text-primary-foreground text-sm">Jacaranda Playgroup</span>
               </div>
               <p className="text-primary-foreground/40 font-body text-xs">
-                © 2026 Jacaranda Daycare. All rights reserved.
+                © 2026 Jacaranda Playgroup. All rights reserved.
               </p>
             </div>
           </motion.div>

@@ -52,14 +52,14 @@ const HeroSection = () => {
               <span className="text-primary-foreground font-display font-black text-2xl">J</span>
             </div>
             <span className="font-display font-bold text-xl text-primary-foreground tracking-wide">
-              Jacaranda Daycare
+              Jacaranda Playgroup
             </span>
           </div>
 
           <h1 className="font-display font-black text-4xl md:text-6xl lg:text-7xl text-primary-foreground leading-tight mb-6">
             Welcome to{" "}
             <span className="text-gradient-jacaranda">Jacaranda</span>{" "}
-            <span className="text-sunshine">Daycare</span>
+            <span className="text-sunshine">Playgroup</span>
           </h1>
 
           <p className="text-lg md:text-xl text-primary-foreground/80 font-body mb-8 max-w-lg mx-auto">
