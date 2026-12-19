@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import popupChild from "@/assets/popup-child-poster.png";
+import popupChild from "@/assets/popup-child-poster-transparent.png";
 
 const FloatingPopup = () => {
   const [visible, setVisible] = useState(false);
